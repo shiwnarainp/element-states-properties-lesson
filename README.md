@@ -29,7 +29,6 @@ A 10-minute interactive activity for 10th-grade New York State Regents Chemistry
 ## Other features
 
 - **Navigation controls:** Back, Next, Hint and Reset in every part.
-- **Teacher key:** answers and a full reset.
 - **Optional sound:** off by default.
 - **Not color alone:** letter tags (S/L/G/?, M/NM/ML) mark the highlighted tiles, so color is never the only cue.
 - **Drag-and-drop alternatives:** every drag-and-drop task also works by tap or keyboard.
