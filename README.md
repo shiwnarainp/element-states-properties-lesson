@@ -17,7 +17,7 @@ A 10-minute interactive activity for 10th-grade New York State Regents Chemistry
 | States of matter | 0–2 min | Reveal **Solids** (blue, 86), **Liquids** (orange, Br and Hg), **Gases** (green, 11) and **Unconfirmed** (Fm–Og, 100–118) on the table. Click elements to see the name, symbol, atomic number and state. Mini-challenge: the two liquids, three gases, the state of iron and the most common state. |
 | Classification | 2–5 min | Reveal **Metals** (blue, 79), **Nonmetals** (green, 18, including H) and **Metalloids** (purple: B, Si, Ge, As, Sb, Te). Highlight the staircase. Clicking an element shows its classification and properties. Drag-and-drop sort of Na, Fe, Cu, O, S, Cl, Si, B and Ge. |
 | Properties | 5–8 min | Three cards with demonstrations. **Metals:** hammer (malleable), draw into wire (ductile), conductivity (bulb lights). **Nonmetals:** apply force (sulfur shatters), conductivity (bulb off), oxygen gas. **Metalloids:** a silicon chip with a 3-way metal / silicon / nonmetal circuit comparison and doping. Then an interactive comparison chart and a property-matching challenge. |
-| Mastery challenge | 8–10 min | Five multiple-choice questions with immediate feedback, then the score and percentage, explanations, Try again, the three takeaways and the closing message, plus print / Save as PDF. |
+| Mastery challenge | 8–10 min | Five multiple-choice questions (answer choices shuffled for each student and on every retry) with immediate feedback, then the score and percentage, explanations, Try again, the three takeaways and the closing message, plus print / Save as PDF. |
 
 ## Scientific conventions
 
